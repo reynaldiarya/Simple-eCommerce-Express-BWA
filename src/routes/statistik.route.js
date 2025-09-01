@@ -1,12 +1,12 @@
-import express from "express";
-import { getRange, getSingle } from "../controllers/statistik.controller.js";
-import { verifyToken } from "../middlewares/verifyToken.js";
+import express from 'express'
+import { getRange, getSingle } from '../controllers/statistik.controller.js'
+import { verifyToken } from '../middlewares/verifyToken.js'
 
-const router = express.Router();
-router.use(verifyToken);
+const router = express.Router()
+router.use(verifyToken)
 
 // Semua endpoint dilindungi oleh JWT
-router.get("/range", getRange);
-router.get("/single", getSingle);
+router.get('/range', getRange)
+router.get('/single', getSingle)
 
 export default router

@@ -3,7 +3,7 @@ export const successResponse = (res, message, data = null, status = 200) => {
         success: true,
         message,
         data,
-    });
+    })
 }
 
 export const errorResponse = (res, message, data = null, status = 400) => {
@@ -11,5 +11,5 @@ export const errorResponse = (res, message, data = null, status = 400) => {
         success: false,
         message,
         data,
-    });
+    })
 }
